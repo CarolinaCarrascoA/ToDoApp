@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+backend/bin/
+backend/obj/
+frontend/dist/
+frontend/.angular/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# IDE files
+.vs/
+.vscode/settings.json
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment files
+*.env
+*.env.local
+*.env.production
+
+# Temporary files
+*.tmp
+*.temp
